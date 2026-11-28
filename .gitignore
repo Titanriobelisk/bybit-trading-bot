@@ -1,0 +1,4 @@
+﻿config/*.local.json
+logs/
+*.log
+build/
